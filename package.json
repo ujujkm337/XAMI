@@ -1,0 +1,31 @@
+{
+  "name": "xam-telegram-clone-backend",
+  "version": "1.0.0",
+  "description": "Backend service for XAM Messenger, a Telegram clone, optimized for Render deployment.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "migrate": "node migrate.js"
+  },
+  "keywords": [
+    "real-time",
+    "messenger",
+    "telegram-clone",
+    "fastify",
+    "websocket",
+    "render"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.476.0",
+    "@aws-sdk/s3-request-presigner": "^3.476.0",
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.3.1",
+    "fastify": "^4.25.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.11.3",
+    "socket.io": "^4.7.3"
+  }
+}
